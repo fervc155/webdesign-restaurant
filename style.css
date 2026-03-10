@@ -1,0 +1,404 @@
+body
+{
+	padding: 0;
+	font-family: 'Poppins';
+	margin: 0;
+}
+
+
+.contenedor
+{
+	width: 90%;
+	margin: 1280px;
+	margin: 0 auto;
+
+}
+
+
+.menu
+{
+	background-color: #fff;
+	padding: 9px 20px;
+}
+
+
+.menu .contenedor
+{
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	justify-content: space-between;
+	-ms-align-items: center;
+	align-items: center;
+}
+
+body a
+{
+	text-decoration: none;
+}
+
+header .logo
+{
+	font-size: 26px;
+	font-weight: bold;
+}
+
+
+nav ul li
+{
+	display: inline-block;
+	margin: 0 20px;
+}
+nav ul li a
+{
+	color: black;
+}
+
+
+
+
+/*  INTRO */
+
+
+#intro
+{
+	background-image: url(imagenes/back.jpg);
+	text-align: center;
+	height: 60vh;
+	margin-top: -60px;
+	-webkit-background-size: cover;
+	background-size: cover;
+	background-attachment: fixed;
+	background-position: 57% 48%;
+
+}
+
+
+#intro h1
+{
+	font-family: 'Playfair Display', serif;
+	font-size: 72px;
+	color: white;
+	padding-top: 60px;
+}
+
+#intro p
+{
+	color: #bfbfbf;
+	font-size: 18px;
+	line-height: 30px;
+	width: 60%;
+	margin: 0 auto;
+
+}
+
+
+#intro .menu
+{
+	text-decoration: none;
+	color: white;
+	border: 1px solid white;
+	padding: 9px;
+	background-color: transparent;
+}
+
+#intro .reservation
+{
+	text-decoration: none;
+	color: white;
+	padding: 9px;
+	background-color: #BE9F6C;
+	border: none;
+
+}
+
+
+#intro .botones
+{
+	margin-top: 50px;
+}
+
+#intro .botones a:nth-child(1)
+{
+	margin-right: 20px;
+}
+
+
+
+
+/*  STORY */
+
+
+
+#story
+{
+	padding: 90px;
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	justify-content: center;
+}
+
+
+.story
+{
+	color: #bfbfbf;
+	letter-spacing: 20px;
+	font-weight: 700;
+
+}
+
+hr
+{
+	width: 40px;
+	float: left;
+	border-color: #BE9F6C;
+
+}
+
+
+h2
+{
+	margin-top: 50px;
+	font-size: 40px;
+		font-family: 'Playfair Display', serif;
+		font-weight: 300;
+
+}
+
+
+#story .text
+{
+	font-size: 17px;
+	color: #939393;
+	line-height: 30px;
+	width: 80%;
+}
+
+
+#story .izquierda
+{
+	width: 45%;
+	padding: 1rem 3rem	;
+}
+
+
+/*  MENUU */
+
+
+#menuu
+{
+	background-color: #1f1f1f;
+}
+
+
+#menuu .contenedor
+{
+	max-width: 1100px;
+
+}
+
+
+#menuu .foto
+{
+	background-image: url(imagenes/cangrejo.png);
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 300px;
+	-webkit-background-size: cover;
+	background-size: cover;
+}
+
+
+#menuu .linea1 div,
+#menuu .linea2 div
+{
+	display: inline-block;
+	width: 33%;
+}
+
+
+#menuu .linea1,
+#menuu .linea2 
+{
+	background-color: #fff;
+	text-align: center;
+}
+
+#menuu ul
+{
+	margin: 0;padding: 0;
+}
+#menuu li
+{
+	list-style: none;
+ 
+}
+
+
+#menuu .precio
+{
+	color: #BE9F6C;
+	font-size: 24px;
+	margin-bottom: 15px;
+}
+
+
+#menuu .titulo
+{
+	font-family: 'Playfair Display',serif;
+	font-size: 24px;
+	font-weight: lighter;
+
+}
+
+#menuu .parrafo
+{
+	color: #666;
+	line-height: 30px;
+	margin-top: 20px;
+	padding: 1rem;
+	font-size: 14px;
+
+}
+
+
+ .texto
+{
+	position: relative;
+	top: -2rem;
+}
+
+
+
+#testimonials
+{
+	text-align: center;
+	background-color: #f6f6f6;
+	padding: 90px 0;
+
+
+}
+
+
+#testimonials .titulo
+{
+	color: #bfbfbf;
+	letter-spacing: 2px;
+	font-weight: bold;
+}
+
+#testiminials hr
+{
+	width: 40px;
+	float: none;
+	margin: 0 auto;
+	text-align: center;
+}
+
+#testimonials .contenedor
+{
+	max-width: 1000px;
+}
+.contenedor-testimonals
+{
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	justify-content: space-between;
+
+
+
+}
+
+.testimonial
+{
+	width: 20%;
+	text-align: left;
+}
+
+.testimonial img
+{
+	width: 55%;
+}
+
+
+.testimonial .texto
+{
+	margin-top: 2rem;
+}
+
+
+/* CONTACTO */
+#contacto
+{
+	background-image: url(imagenes/restaurant.jpg);
+	color: white;
+	text-align: center;
+	padding: 90px 0;
+}
+
+#contacto .contenedor
+{
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	justify-content: center;
+}
+
+#contacto .izquierda,
+#contacto .derecha
+{
+	background-color: #1f1f1f;
+	padding: 77px 29px;
+}
+
+#contacto .izquierda
+{
+	margin-right: 40px;
+}
+
+#contacto ul
+{
+	border-bottom: 1px solid #BE9F6C;
+	padding: 0;
+	margin: 0;
+	margin-bottom: 20px;
+}
+
+#contacto ul:nth-child(4)
+{
+	border: none;
+}
+
+#contacto ul li
+{
+	list-style: none;
+	font-size: 15px;
+
+}
+
+#contacto h2
+{
+	font-size: 32px;
+	font-weight: lighter;
+}
+
+
+#contacto a
+{
+	color: white;
+	padding: 9px;
+	background-color: #BE9F6C;
+	letter-spacing: 2px;
+	display: inline-block;
+	margin-top: 20px;
+}
